@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    list-style: none;
+    width: 100vw;
+    height: 100vh;
+}
+li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    background-color: crimson;
+    height: 100%;
+    text-align: center;
+    color: white;
+    font-family: "Momo Trust Display", sans-serif;
+    font-size: 4em;
+}
+li:hover {
+    background-color: #883042;
+    color:beige;
+}
